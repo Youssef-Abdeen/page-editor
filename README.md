@@ -53,4 +53,4 @@ Each sample campaign shows a different state:
 ## Before you share or deploy it
 
 - **Licence of the columns package.** `@blocknote/xl-multi-column` is licensed "GPL-3.0 OR PROPRIETARY"; the other BlockNote packages are MPL-2.0. Check that this suits you before you distribute the project or use the package in a closed-source product. [The editor](docs/EDITOR.md#columns) says how to remove it.
-- **The local backend has no login** and writes to disk. Anyone who can reach it can change the data, so do not put it on the public internet. It also needs a server with a writable folder, so it will not keep data on serverless hosting.
+- **The local backend has no login** and writes to disk. 
