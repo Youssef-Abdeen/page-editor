@@ -1,0 +1,8 @@
+@font-face {
+  font-family: "Roboto Fallback";
+  src: local("Arial");
+  ascent-override: 92.98%;
+  descent-override: 24.47%;
+  line-gap-override: 0%;
+  size-adjust: 99.78%;
+}
